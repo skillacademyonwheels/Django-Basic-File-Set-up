@@ -20,6 +20,8 @@ from . import views # Importing views from the current directory
 
 urlpatterns = [
     path('admin/', admin.site.urls),
+
+    ## Adding URL patterns for the views
     path('', views.home, name='home'),
     path('about/', views.about, name='about'),
     path('contact/', views.contact, name='contact'),
